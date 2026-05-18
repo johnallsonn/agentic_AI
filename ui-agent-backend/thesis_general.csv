@@ -1,0 +1,321 @@
+Check ID,Macropoint,Checkpoint (Micropoint)
+1.1,Title,"Is the title concise and appropriately specific (<=15 words, minimal jargon)?"
+1.2,Title,Does the title clearly reflect the main variables or themes of the research?
+1.3,Title,Does the title indicate scope/context (population/time/location) if relevant?
+1.4,Title,Is the title informative rather than vague or overly general?
+1.5,Title,Does the title imply the research problem or question being addressed?
+1.6,Title,Is the title free of unexplained abbreviations/acronyms and correctly spelled?
+1.7,Title,Does the title match the thesis content (nothing misleading or absent)?
+1.8,Title,Is the wording academically appropriate and professional?
+1.9,Title,Does the title follow required capitalization/formatting guidelines?
+1.1,Title,"Overall, does the title capture the essence of the research effectively?"
+2.1,Abstract,Does the abstract state the research problem/objective clearly?
+2.2,Abstract,Does it briefly describe the methodology/approach used?
+2.3,Abstract,Are key results/findings concisely summarized?
+2.4,Abstract,Does it mention conclusions/implications of the findings?
+2.5,Abstract,Is it within the required word limit and self-contained?
+2.6,Abstract,"Is the language clear and direct, avoiding unnecessary jargon?"
+2.7,Abstract,Are citations and unexplained acronyms avoided in the abstract?
+2.8,Abstract,"Is balance maintained across problem, method, results, and conclusions?"
+2.9,Abstract,Are relevant keywords provided and well aligned with the study?
+2.1,Abstract,"Overall, does the abstract provide a complete, stand-alone summary?"
+3.1,Introduction & Background,Does the introduction provide broad context/background to orient the reader?
+3.2,Introduction & Background,Is the importance/motivation for the topic articulated?
+3.3,Introduction & Background,Are key terms/concepts defined for comprehension?
+3.4,Introduction & Background,Is there a focused background review leading to the problem?
+3.5,Introduction & Background,Is the content relevant and free from digressions?
+3.6,Introduction & Background,Does the introduction narrow logically from broad to specific?
+3.7,Introduction & Background,"Is the writing clear, engaging, and academically sound?"
+3.8,Introduction & Background,Is a knowledge gap/issue highlighted to set up the study's need?
+3.9,Introduction & Background,Does it transition logically to the problem statement?
+3.1,Introduction & Background,"Overall, does the introduction frame the study convincingly?"
+4.1,Problem Statement,"Is an explicit, focused problem statement presented?"
+4.2,Problem Statement,Is the problem specific and researchable (not overly broad)?
+4.3,Problem Statement,Does it stem logically from the background/gap?
+4.4,Problem Statement,Is the problem's significance/impact conveyed?
+4.5,Problem Statement,Is the problem framed for empirical or analytical investigation?
+4.6,Problem Statement,Is the language clear and minimally jargon-laden?
+4.7,Problem Statement,Is there consistency with the later purpose/objectives?
+4.8,Problem Statement,Is the scope manageable for a thesis?
+4.9,Problem Statement,Does it identify the precise gap to be addressed?
+4.1,Problem Statement,"Overall, is the research problem compelling and well-posed?"
+5.1,Research Gap & Rationale,Is a meaningful research gap explicitly identified?
+5.2,Research Gap & Rationale,Is the gap tied to the problem statement?
+5.3,Research Gap & Rationale,Is evidence cited to substantiate the gap's existence?
+5.4,Research Gap & Rationale,Is a clear rationale provided for addressing the gap now?
+5.5,Research Gap & Rationale,Is it explained how the study will fill the gap?
+5.6,Research Gap & Rationale,Is the gap non-trivial and significant to the field?
+5.7,Research Gap & Rationale,Is novelty positioned realistically (no overstatements)?
+5.8,Research Gap & Rationale,Are potential impacts/benefits of filling the gap noted?
+5.9,Research Gap & Rationale,Is the rationale concise and focused?
+5.1,Research Gap & Rationale,"Overall, is a strong case made for the study's necessity?"
+6.1,Research Aim & Objectives,Is an overall aim/purpose clearly stated?
+6.2,Research Aim & Objectives,"Are specific, action-oriented objectives listed?"
+6.3,Research Aim & Objectives,Do objectives cover all aspects needed to address the problem?
+6.4,Research Aim & Objectives,Are objectives realistic and achievable within scope?
+6.5,Research Aim & Objectives,Are objectives measurable/verifiable?
+6.6,Research Aim & Objectives,Is there a logical order or hierarchy among objectives?
+6.7,Research Aim & Objectives,Do objectives align with the gap and problem?
+6.8,Research Aim & Objectives,Is there no mismatch with later methods and results?
+6.9,Research Aim & Objectives,Are sub-objectives (if any) clearly organized?
+6.1,Research Aim & Objectives,"Overall, are objectives clear, succinct, and justified?"
+7.1,Research Questions/Hypotheses,Are the research questions (RQs) explicitly stated (if used)?
+7.2,Research Questions/Hypotheses,Do RQs follow logically from problem and objectives?
+7.3,Research Questions/Hypotheses,"Are RQs clear, specific, and answerable?"
+7.4,Research Questions/Hypotheses,Are hypotheses clearly formulated (if used)?
+7.5,Research Questions/Hypotheses,Do hypotheses correspond to RQs/objectives?
+7.6,Research Questions/Hypotheses,Are hypotheses testable with the planned methodology?
+7.7,Research Questions/Hypotheses,Are null/alternative forms used where appropriate?
+7.8,Research Questions/Hypotheses,Are variables/terms in RQs/hypotheses defined?
+7.9,Research Questions/Hypotheses,Is there consistency: analyses address stated RQs/hypotheses?
+7.1,Research Questions/Hypotheses,"Overall, are RQs/hypotheses framed with sufficient clarity?"
+8.1,Significance & Novelty,Is the significance of the study clearly stated?
+8.2,Significance & Novelty,Is the novelty/originality explicitly highlighted?
+8.3,Significance & Novelty,Are theoretical/practical contributions identified?
+8.4,Significance & Novelty,Is differentiation from prior work articulated (what's new)?
+8.5,Significance & Novelty,Are reasons for importance concrete and specific?
+8.6,Significance & Novelty,Are stakeholders/beneficiaries identified where relevant?
+8.7,Significance & Novelty,Are claims realistic and supported (no overreach)?
+8.8,Significance & Novelty,Does significance align with the earlier rationale?
+8.9,Significance & Novelty,Are broader implications noted appropriately?
+8.1,Significance & Novelty,"Overall, is the value proposition of the study convincing?"
+9.1,Scope & Delimitations,"Is the study's scope (variables, population, time, context) defined?"
+9.2,Scope & Delimitations,Are delimitations (intentional boundaries) stated?
+9.3,Scope & Delimitations,Are reasons for chosen delimitations explained?
+9.4,Scope & Delimitations,Are exclusions/non-covered aspects clarified?
+9.5,Scope & Delimitations,Is scope appropriate to meet objectives (neither too narrow nor broad)?
+9.6,Scope & Delimitations,Are key assumptions underlying the scope noted?
+9.7,Scope & Delimitations,Does the study stay within the defined scope?
+9.8,Scope & Delimitations,Are context conditions for interpretation articulated?
+9.9,Scope & Delimitations,Are applicability/audience limits acknowledged?
+9.1,Scope & Delimitations,"Overall, are boundaries and applicability well delineated?"
+10.1,Literature Review,"Are key theories, concepts, and findings comprehensively covered?"
+10.2,Literature Review,"Are sources current and relevant (>=30-40% recent, ~last 5 years)?"
+10.3,Literature Review,Is there critical comparison/contrast (not mere summary)?
+10.4,Literature Review,Is the review logically organized (thematic/chronological)?
+10.5,Literature Review,Are gaps/inconsistencies identified to justify the study?
+10.6,Literature Review,Are seminal/authoritative works included where needed?
+10.7,Literature Review,"Are sources scholarly/credible (peer-reviewed, reputable)?"
+10.8,Literature Review,Are citations correct and complete in-text and in references?
+10.9,Literature Review,Is the review focused (minimal tangents)?
+10.1,Literature Review,"Overall, is the review thorough, current, and critical?"
+11.1,Theoretical/Conceptual Framework,Is a suitable theory or conceptual model identified (or justified absence)?
+11.2,Theoretical/Conceptual Framework,Is the framework clearly explained with defined constructs?
+11.3,Theoretical/Conceptual Framework,Are relationships among variables/concepts articulated (diagram if helpful)?
+11.4,Theoretical/Conceptual Framework,Is the framework's relevance to the problem justified?
+11.5,Theoretical/Conceptual Framework,Are multiple theories integrated coherently if combined?
+11.6,Theoretical/Conceptual Framework,Does the framework guide RQs/hypotheses or interpretation?
+11.7,Theoretical/Conceptual Framework,Are assumptions/limitations of the framework acknowledged?
+11.8,Theoretical/Conceptual Framework,Is there consistency between framework and later analyses?
+11.9,Theoretical/Conceptual Framework,"If no formal theory, is a clear conceptual basis established?"
+11.1,Theoretical/Conceptual Framework,"Overall, does the framework strengthen design and interpretation?"
+12.1,Research Design & Methodology,"Is the research design explicitly stated (e.g., experimental, case study)?"
+12.2,Research Design & Methodology,Is the design appropriate for the objectives/questions?
+12.3,Research Design & Methodology,Is the approach (qual/quant/mixed) stated and justified?
+12.4,Research Design & Methodology,Are variables/phenomena identified or operationalized?
+12.5,Research Design & Methodology,"Is the time frame/setting (e.g., cross-sectional/longitudinal) clear?"
+12.6,Research Design & Methodology,Are specific methodological strategies specified where relevant?
+12.7,Research Design & Methodology,Is the design choice justified over alternatives?
+12.8,Research Design & Methodology,Are inherent design limitations acknowledged?
+12.9,Research Design & Methodology,Is the design described to enable high-level replication?
+12.1,Research Design & Methodology,"Overall, is the design clear, appropriate, and justified?"
+13.1,Sampling & Subjects,Is the target population or data source defined?
+13.2,Sampling & Subjects,Is sample size stated and justified (power/rationale)?
+13.3,Sampling & Subjects,Is the sampling method described (random/purposive/etc.)?
+13.4,Sampling & Subjects,Are inclusion/exclusion criteria specified?
+13.5,Sampling & Subjects,Does the sample adequately represent the population/phenomenon?
+13.6,Sampling & Subjects,Are participant/data characteristics described where relevant?
+13.7,Sampling & Subjects,Are sampling limitations acknowledged transparently?
+13.8,Sampling & Subjects,Are data sources and selection processes explained (if archival)?
+13.9,Sampling & Subjects,Is the sampling ethical and appropriate?
+13.1,Sampling & Subjects,"Overall, are sample and selection sound for study goals?"
+14.1,Data Collection Methods,Is the data collection process described step-by-step?
+14.2,Data Collection Methods,"Are instruments/tools identified (survey, interview, apparatus)?"
+14.3,Data Collection Methods,Are setting and timing of collection clear?
+14.4,Data Collection Methods,Are multiple phases/sources described and integrated?
+14.5,Data Collection Methods,Is a pilot/trial noted if conducted?
+14.6,Data Collection Methods,Are procedures to ensure data quality described?
+14.7,Data Collection Methods,Were collection challenges noted and addressed?
+14.8,Data Collection Methods,Does collection align with ethical standards?
+14.9,Data Collection Methods,Is collected data suitable for answering RQs?
+14.1,Data Collection Methods,"Overall, is collection appropriate and reproducible?"
+15.1,Instruments & Measures,Are instruments (questionnaires/tests/measures) detailed?
+15.2,Instruments & Measures,Are sources cited for standardized tools or development explained for new ones?
+15.3,Instruments & Measures,Is instrument validity addressed (content/construct)?
+15.4,Instruments & Measures,"Is reliability addressed (e.g., Cronbach's alpha, inter-rater)?"
+15.5,Instruments & Measures,Are sample items/examples provided (or in appendix)?
+15.6,Instruments & Measures,Are qualitative protocols (interview/observation) described clearly?
+15.7,Instruments & Measures,Are equipment/software and settings/calibration noted where relevant?
+15.8,Instruments & Measures,Is raw measurement recording/scoring explained?
+15.9,Instruments & Measures,Are full instruments provided or referenced (appendix/repo)?
+15.1,Instruments & Measures,"Overall, are instruments appropriate, valid, and reliable?"
+16.1,Data Analysis Techniques,"Are analysis methods (stats, coding, models) clearly described?"
+16.2,Data Analysis Techniques,Are analyses mapped to each RQ/hypothesis?
+16.3,Data Analysis Techniques,Are statistical tests/models appropriate for data type/assumptions?
+16.4,Data Analysis Techniques,Is qualitative analysis process (coding/themes) explained?
+16.5,Data Analysis Techniques,Are software/tools named (SPSS/R/NVivo/etc.)?
+16.6,Data Analysis Techniques,Are method assumptions checked/reported where relevant?
+16.7,Data Analysis Techniques,"Are metrics, p-values, CIs, effect sizes, or trustworthiness criteria reported?"
+16.8,Data Analysis Techniques,Is mixed-methods integration explained if applicable?
+16.9,Data Analysis Techniques,Are data preparation steps (cleaning/missing data) described?
+16.1,Data Analysis Techniques,"Overall, is the analysis plan sound and transparent?"
+17.1,Validation & Reliability,"Are results validated (e.g., triangulation, cross-validation, sanity checks)?"
+17.2,Validation & Reliability,Are reliability/consistency checks reported where applicable?
+17.3,Validation & Reliability,Are key experiments/observations replicated or repeated?
+17.4,Validation & Reliability,Is error/uncertainty quantified and discussed?
+17.5,Validation & Reliability,Is data transparency addressed (samples/raw data shared or described)?
+17.6,Validation & Reliability,Are materials/code/protocols accessible for replication (appendix/repo)?
+17.7,Validation & Reliability,Are critical calculations cross-checked/benchmarked?
+17.8,Validation & Reliability,Are threats to validity identified and mitigations discussed?
+17.9,Validation & Reliability,Are results benchmarked against standards/literature where relevant?
+17.1,Validation & Reliability,"Overall, are findings robust, credible, and reproducible?"
+18.1,Ethical Compliance,Is formal ethics approval documented where required?
+18.2,Ethical Compliance,Was informed consent obtained and described?
+18.3,Ethical Compliance,Are confidentiality and data privacy protections described?
+18.4,Ethical Compliance,Are animal/biosafety ethics followed and documented if relevant?
+18.5,Ethical Compliance,Are funding/conflicts of interest disclosed and addressed?
+18.6,Ethical Compliance,Are discipline-specific ethical standards adhered to?
+18.7,Ethical Compliance,Is there no sign of misconduct (fabrication/falsification)?
+18.8,Ethical Compliance,Were special precautions taken for sensitive/vulnerable groups?
+18.9,Ethical Compliance,Are ethical considerations discussed in the main text?
+18.1,Ethical Compliance,"Overall, does the study uphold ethical research standards?"
+19.1,Results Presentation,Are results organized logically (by RQ/theme/hypothesis)?
+19.2,Results Presentation,Are all relevant findings reported (no key omissions)?
+19.3,Results Presentation,"Is reporting objective, separating results from interpretation?"
+19.4,Results Presentation,Are appropriate statistics/values provided for quant results?
+19.5,Results Presentation,Are illustrative quotes/examples provided for qual results?
+19.6,Results Presentation,Are important trends/patterns highlighted clearly?
+19.7,Results Presentation,Are negative/unexpected results reported appropriately?
+19.8,Results Presentation,Is duplication avoided (efficient presentation)?
+19.9,Results Presentation,Are conclusions deferred to discussion (results stay factual)?
+19.1,Results Presentation,"Overall, are findings presented clearly and completely?"
+20.1,Figures and Tables,Are all figures/tables numbered and titled correctly?
+20.2,Figures and Tables,Is each figure/table referenced and discussed in text?
+20.3,Figures and Tables,Are captions informative and self-explanatory?
+20.4,Figures and Tables,"Are units, labels, legends correct and readable?"
+20.5,Figures and Tables,Are visualizations appropriate and not misleading?
+20.6,Figures and Tables,Are figures of sufficient resolution/quality?
+20.7,Figures and Tables,Do tables have proper headings and necessary footnotes?
+20.8,Figures and Tables,Are charts/diagrams used effectively to summarize results?
+20.9,Figures and Tables,Do visuals materially enhance understanding of findings?
+20.1,Figures and Tables,"Overall, are visuals well-designed and compliant with format?"
+21.1,Interpretation of Results,Are all major results interpreted (what they mean)?
+21.2,Interpretation of Results,Are RQs/hypotheses explicitly answered/addressed?
+21.3,Interpretation of Results,Are patterns/relationships explained with plausible reasoning?
+21.4,Interpretation of Results,Are anomalies addressed with potential explanations?
+21.5,Interpretation of Results,Are significance and non-significance properly distinguished?
+21.6,Interpretation of Results,Are alternative explanations considered (esp. qualitative)?
+21.7,Interpretation of Results,Are claims grounded in presented data (no overreach)?
+21.8,Interpretation of Results,Is interpretation linked to the theoretical/conceptual framework?
+21.9,Interpretation of Results,Is tone appropriately cautious/confident based on evidence?
+21.1,Interpretation of Results,"Overall, is interpretation thoughtful and data-grounded?"
+22.1,Comparison with Literature (Global Context),Are findings compared with prior studies (agreements/disagreements)?
+22.2,Comparison with Literature (Global Context),Are comparisons properly cited to literature?
+22.3,Comparison with Literature (Global Context),Is novelty highlighted via differences/additions to prior work?
+22.4,Comparison with Literature (Global Context),Are reasons for discrepancies/agreements discussed?
+22.5,Comparison with Literature (Global Context),Are findings placed in a global/broader context where relevant?
+22.6,Comparison with Literature (Global Context),Are results evaluated against benchmarks/standards if applicable?
+22.7,Comparison with Literature (Global Context),Does discussion avoid insularity (actively engages literature)?
+22.8,Comparison with Literature (Global Context),Are multiple perspectives/schools of thought considered?
+22.9,Comparison with Literature (Global Context),Is scholarly positioning clear (where this work sits in the field)?
+22.1,Comparison with Literature (Global Context),"Overall, are results well-connected to existing knowledge?"
+23.1,Discussion of Implications,Are theoretical implications articulated (impact on concepts/models)?
+23.2,Discussion of Implications,Are practical/policy/industry implications identified?
+23.3,Discussion of Implications,Do implications close the loop with the initial problem/gap?
+23.4,Discussion of Implications,Are implications reasonable and derived from findings?
+23.5,Discussion of Implications,Are societal/ethical implications considered if relevant?
+23.6,Discussion of Implications,Do findings demonstrably expand field knowledge?
+23.7,Discussion of Implications,Are limitations considered when stating implications?
+23.8,Discussion of Implications,Is the 'so what' question answered clearly?
+23.9,Discussion of Implications,Are applicability and beneficiaries discussed where relevant?
+23.1,Discussion of Implications,"Overall, are broader meanings and uses of findings clear?"
+24.1,Conclusion,Are main findings succinctly summarized?
+24.2,Conclusion,Are objectives/questions explicitly addressed as achieved or not?
+24.3,Conclusion,Does conclusion synthesize insights without introducing new data?
+24.4,Conclusion,Are key contributions reiterated clearly?
+24.5,Conclusion,Is the tone measured and evidence-based?
+24.6,Conclusion,Are recommendations/future work placed appropriately (here or next)?
+24.7,Conclusion,Is significance of outcomes reinforced?
+24.8,Conclusion,Is the conclusion concise and impactful?
+24.9,Conclusion,Is there a satisfying link back to the study's opening?
+24.1,Conclusion,"Overall, does the conclusion close the thesis effectively?"
+25.1,Limitations,Are study limitations clearly identified?
+25.2,Limitations,"Are design-related limitations discussed (sampling, bias, control)?"
+25.3,Limitations,Are scope/generalizability constraints described?
+25.4,Limitations,"Are method/data limitations acknowledged (measurement, unmeasured vars)?"
+25.5,Limitations,Is impact of each limitation on results/interpretations explained?
+25.6,Limitations,Is there transparency (no concealment of major limitations)?
+25.7,Limitations,Are limitations distinguished from delimitations appropriately?
+25.8,Limitations,Are unforeseen obstacles noted where relevant?
+25.9,Limitations,Are remedies for limitations suggested for future work?
+25.1,Limitations,"Overall, is the limitations discussion honest and adequate?"
+26.1,Recommendations & Future Work,Are future research directions proposed?
+26.2,Recommendations & Future Work,Are recommendations specific and actionable (not vague)?
+26.3,Recommendations & Future Work,Do suggestions follow logically from results/limitations?
+26.4,Recommendations & Future Work,Are practical recommendations offered where applicable?
+26.5,Recommendations & Future Work,Are innovative extensions or new angles proposed?
+26.6,Recommendations & Future Work,Is scope of recommendations reasonable (no overreach)?
+26.7,Recommendations & Future Work,Are beneficiaries or target audiences for recommendations identified?
+26.8,Recommendations & Future Work,Are suggestions situated within field trends/debates?
+26.9,Recommendations & Future Work,Are recommendations prioritized or organized sensibly?
+26.1,Recommendations & Future Work,"Overall, does this section provide a useful forward roadmap?"
+27.1,References & Citation Quality,Does the reference list include all cited sources (no mismatches)?
+27.2,References & Citation Quality,Are sources recent and relevant (good share from last 5 years)?
+27.3,References & Citation Quality,Are sources high-quality (peer-reviewed/authoritative)?
+27.4,References & Citation Quality,Are seminal works included where appropriate?
+27.5,References & Citation Quality,Is a single citation style used consistently throughout?
+27.6,References & Citation Quality,Are DOIs/URLs included where applicable?
+27.7,References & Citation Quality,Do in-text citations match reference entries exactly?
+27.8,References & Citation Quality,Are reference entries complete and error-free?
+27.9,References & Citation Quality,Is citation frequency appropriate to support claims?
+27.1,References & Citation Quality,"Overall, is referencing thorough, current, and correctly formatted?"
+28.1,Appendices & Supplementary Material,"Are supporting materials (data, instruments, transcripts) included as needed?"
+28.2,Appendices & Supplementary Material,"Are appendices clearly organized, labeled, and referenced in text?"
+28.3,Appendices & Supplementary Material,Do appendices enable verification/replication (sufficient detail)?
+28.4,Appendices & Supplementary Material,Are large data/code provided via links or summarized appropriately?
+28.5,Appendices & Supplementary Material,Are ethics documents/approvals included where relevant?
+28.6,Appendices & Supplementary Material,Are auxiliary analyses/results provided without cluttering main text?
+28.7,Appendices & Supplementary Material,Do appendices avoid unnecessary or unused content?
+28.8,Appendices & Supplementary Material,Are special media (video/code) described with access instructions?
+28.9,Appendices & Supplementary Material,Do appendices follow required formatting/pagination rules?
+28.1,Appendices & Supplementary Material,"Overall, do appendices enhance transparency and depth?"
+29.1,Writing Quality & Clarity,Is grammar/spelling/punctuation accurate throughout?
+29.2,Writing Quality & Clarity,Is the tone formal and appropriate for academic work?
+29.3,Writing Quality & Clarity,Are sentences/paragraphs clear and not overly complex?
+29.4,Writing Quality & Clarity,Is there good flow and logical progression within sections?
+29.5,Writing Quality & Clarity,Is redundancy minimized; content concise yet complete?
+29.6,Writing Quality & Clarity,Are technical terms/acronyms defined and used consistently?
+29.7,Writing Quality & Clarity,Is language neutral and evidence-based (no bias)?
+29.8,Writing Quality & Clarity,Is tense/voice consistent and appropriate across sections?
+29.9,Writing Quality & Clarity,Does the argument anticipate and answer reader questions?
+29.1,Writing Quality & Clarity,"Overall, is the thesis readable, clear, and rigorous?"
+30.1,Formatting & Style Consistency,Does the thesis meet institutional formatting rules (margins/fonts/spacing)?
+30.2,Formatting & Style Consistency,Are front matter elements formatted correctly (title/abstract/TOC)?
+30.3,Formatting & Style Consistency,Is pagination correct (roman/Arabic as required)?
+30.4,Formatting & Style Consistency,Are headings/subheadings consistent and correctly numbered?
+30.5,Formatting & Style Consistency,Are TOC/Lists of Figures/Tables accurate and synced with pages?
+30.6,Formatting & Style Consistency,Are citations/reference list consistently styled (APA/MLA/IEEE/etc.)?
+30.7,Formatting & Style Consistency,"Are figure/table formats compliant (captions, placement, style)?"
+30.8,Formatting & Style Consistency,Are units/terminology/symbols consistent throughout?
+30.9,Formatting & Style Consistency,Is the document visually uniform (no style anomalies)?
+30.1,Formatting & Style Consistency,"Overall, does presentation meet professional standards?"
+31.1,Originality & Plagiarism Check,Is the work original (no unattributed copying)?
+31.2,Originality & Plagiarism Check,Are quotes/paraphrases properly cited/quoted?
+31.3,Originality & Plagiarism Check,Is similarity index within acceptable limits and justified?
+31.4,Originality & Plagiarism Check,Is there no evidence of copy-paste or style incongruence?
+31.5,Originality & Plagiarism Check,Is reliance on long quotes minimal (author's voice dominant)?
+31.6,Originality & Plagiarism Check,Are external figures/tables credited with permissions as needed?
+31.7,Originality & Plagiarism Check,Is previous author work self-cited to avoid self-plagiarism?
+31.8,Originality & Plagiarism Check,Does the thesis add new knowledge/analysis (not mere compilation)?
+31.9,Originality & Plagiarism Check,Is there no sign of contract cheating or unethical assistance?
+31.1,Originality & Plagiarism Check,"Overall, is the thesis free from plagiarism and ethically authored?"
+32.1,Overall Coherence & Alignment,Do conclusions directly address stated aims/objectives?
+32.2,Overall Coherence & Alignment,Is there consistency across sections (methods fit RQs; results fit methods)?
+32.3,Overall Coherence & Alignment,"Does the thesis tell a coherent, continuous story front to back?"
+32.4,Overall Coherence & Alignment,Are there no major logical/content gaps between sections?
+32.5,Overall Coherence & Alignment,Do conclusions/generalizations match evidential scope (no overreach)?
+32.6,Overall Coherence & Alignment,Are references/appendices/figures all properly linked in text?
+32.7,Overall Coherence & Alignment,Do chapter endings transition smoothly to subsequent sections?
+32.8,Overall Coherence & Alignment,Are there no contradictions between sections' claims?
+32.9,Overall Coherence & Alignment,"Does the thesis feel like a unified, singular work?"
+32.1,Overall Coherence & Alignment,"Overall, is the whole thesis aligned and coherent throughout?"

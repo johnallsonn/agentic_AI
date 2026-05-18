@@ -1,0 +1,12 @@
+Flask==3.0.3
+Flask-Cors==4.0.0
+livekit
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-deepgram
+livekit-plugins-silero
+livekit-plugins-noise-cancellation
+pyttsx3
+python-dotenv
+requests
+pypdf==4.1.0

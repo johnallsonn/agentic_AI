@@ -1,0 +1,39 @@
+# Exclude test scripts
+doi.py
+ui-agent-backend/check_openai_key.py
+
+# Exclude Paperclip folders
+paperclip/
+paperclip-orchestrator/
+
+# Exclude PDFs
+*.pdf
+ui-agent-backend/*.pdf
+
+# Python Virtual Environments
+venv/
+.venv/
+ui-agent-backend/venv/
+
+# Node.js dependencies
+node_modules/
+ui-agent-app/node_modules/
+
+# Build outputs
+dist/
+ui-agent-app/dist/
+ui-agent-app/scratch/
+
+# IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Environment and Bytecode
+__pycache__/
+*.pyc
+.env
+ui-agent-backend/.env
+ui-agent-app/.env
+tmp_uploads/
+ui-agent-backend/tmp_uploads/

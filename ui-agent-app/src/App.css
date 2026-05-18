@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg: #000000;
+  --bg-sidebar: #0a0a0a;
+  --bg-card: #0a0a0a;
+  --border-light: #222222;
+  --text-primary: #ededed;
+  --text-secondary: #a1a1aa;
+  --accent: #ffffff;
+  --accent-faded: rgba(255, 255, 255, 0.1);
+  --blue-accent: #3b82f6;
+}
+
+/* Light Theme Overrides */
+.app-container.light {
+  --bg: #f8fafc;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --border-light: #e2e8f0;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --accent: #2563eb;
+  --accent-faded: rgba(37, 99, 235, 0.1);
+  --blue-accent: #2563eb;
+}
+
+.app-container.light h1, 
+.app-container.light h2, 
+.app-container.light h3, 
+.app-container.light h4,
+.app-container.light .log-entry.user {
+  color: #1e293b !important;
+}
+
+.app-container.light .agent-logs,
+.app-container.light .agent-input,
+.app-container.light .setting-item select {
+  background: #f1f5f9 !important;
+  color: #1e293b !important;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* ========= Minimal Sidebar ========= */
+.sidebar {
+  width: 250px;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border-light);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sidebar h2 {
+  font-size: 1.25rem;
+  color: #fff;
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 400;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.nav-btn:hover {
+  background: var(--border-light);
+  color: var(--text-primary);
+}
+
+.nav-btn.active {
+  background: var(--accent-faded);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* ========= Main Pages (Clean & Spacious) ========= */
+.main-content {
+  flex: 1;
+  padding: 60px 80px;
+  overflow-y: auto;
+  position: relative;
+  width: 100%;
+}
+
+.page {
+  animation: fadeIn 0.4s ease forwards;
+  width: 100%;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.content-padder {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 30px;
+  padding-bottom: 120px; /* Space for fixed agent overlay overlap */
+}
+
+/* Simple Wireframe-style Cards */
+.dummy-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.dummy-box h3, .dummy-box h4 {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.dummy-box p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.dummy-box.alt {
+  border-style: dashed;
+  background: transparent;
+}
+
+/* Settings Forms */
+.settings-options {
+  border: 1px solid var(--border-light);
+  padding: 24px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.setting-item select {
+  padding: 8px 12px;
+  background: #000;
+  color: white;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* =========== Minimal Agent Overlay =========== */
+.agent-overlay {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  width: 400px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 24px 48px -12px rgba(0,0,0,0.8);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.agent-overlay h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.agent-overlay h3::before {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  background: var(--blue-accent);
+  border-radius: 50%;
+}
+
+.agent-logs {
+  background: #050505;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 12px;
+  height: 180px;
+  overflow-y: auto;
+  font-size: 0.85rem;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.log-entry {
+  line-height: 1.5;
+}
+.log-entry.user {
+  color: #fff;
+}
+.log-entry.system {
+  color: var(--text-secondary);
+}
+.log-entry.agent {
+  color: var(--blue-accent);
+}
+
+.agent-form {
+  display: flex;
+  gap: 8px;
+  height: 40px;
+}
+
+.mic-btn {
+  background: #050505;
+  border: 1px solid var(--border-light);
+  color: var(--text-secondary);
+  width: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+}
+
+.mic-btn:hover {
+  color: #fff;
+  border-color: #444;
+}
+
+.mic-btn.listening {
+  color: #ef4444;
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.agent-input {
+  flex: 1;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  background: #050505;
+  color: #fff;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.agent-input:focus {
+  border-color: var(--blue-accent);
+}
+
+.agent-btn {
+  padding: 0 16px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.agent-btn:hover {
+  background: #e5e5e5;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
